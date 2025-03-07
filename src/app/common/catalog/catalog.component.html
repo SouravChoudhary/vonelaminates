@@ -1,0 +1,72 @@
+<div class="container-fluid px-0">
+    <div class="my-4 py-2">
+        <h1 class="main-heading yellow-txt text-center pt-5 text-uppercase mt-5">Gallery and Catalog</h1>
+    </div>
+    <section class=" ">
+  <div class="container">
+<div class="gallery">
+ 
+    <ngx-gallery [options]="galleryOptions" [images]="galleryImages" class="ngx-gallery"></ngx-gallery>
+
+</div>
+  </div>
+ 
+    </section>
+    <section class="first-section first-section-banner">
+        <div class=" container h-100 z-index-10 padding-t-82">
+            <div class="content-wrapper">
+                <h2 class="py-3 yellow-txt">Catalog</h2>
+
+                <div class="wrapper">
+                    <div class="card"><img src="../../../assets/images/products/prd1.jpg" />
+                        <div class="info">
+                            <h1>V1 Plus Catalog 1</h1>
+                            <p (click)="pdfChangeOnclick('V1_Laminate_2023.pdf')" class="cursor-pointer">Click to View</p>
+                            <p>Download</p>
+                            <button >
+                            <a href="../../../assets/pdfs/V1_Laminate_2023.pdf" download="V1PLUS_Catalog1">Download Catalog 1</a></button>
+                        </div>
+                    </div>
+                    <div class="card"><img src="../../../assets/images/products/prd2.jpg" />
+                        <div class="info">
+                            <h1>V1 Plus Catalog 2</h1>
+                            <p  (click)="pdfChangeOnclick('V1_PLUS_ACRYLIC.pdf')" class="cursor-pointer">Click to View</p>
+                            <p>Download</p>
+                            <button>
+                            <a href="../../../assets/pdfs/V1_PLUS_ACRYLIC.pdf" download="V1_PLUS_ACRYLIC">Download Catalog 2</a></button>
+                        </div>
+                    </div>
+                    <!-- <div class="card"><img src="../../../assets/images/products/prd2.jpg" />
+                        <div class="info">
+                            <h1>Catalog2</h1>
+                            <p>Lorem Ipsum is simply dummy text from the printing and typeseting industry</p>
+                            <button>Download</button>
+                        </div>
+                    </div>
+                    <div class="card"><img src="../../../assets/images/products/prd3.jpg" />
+                        <div class="info">
+                            <h1>Catalog3</h1>
+                            <p>Lorem Ipsum is simply dummy text from the printing and typeseting industry</p>
+                            <button>Download</button>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="second-section">
+        <div class="container mt-5 mx-auto">
+            <h2 class="py-3 yellow-txt">Catalog preview</h2>
+
+            <div class="pdf-viewer">
+                <pdf-viewer [src]="pdfSrc"
+                [render-text]="true"
+                [original-size]="false"
+              
+                style="height: 100vh; margin-top: 50px;" [zoom-scale]="'page-fit'" [original-size]="true"[fit-to-page]="true"[autoresize]="true"
+    ></pdf-viewer>
+    `
+            </div>
+        </div>
+    </section>
+</div>

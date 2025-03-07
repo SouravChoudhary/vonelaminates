@@ -1,0 +1,48 @@
+<div class="container-fluid px-0">
+    <section class="first-section first-section-banner">
+        <div class=" container h-100 z-index-10 padding-t-82">
+            <h1 class="main-heading yellow-txt text-center pt-5 text-uppercase">Playground </h1>
+            <div class="picker mt-5 row align-items-center">
+                <p><b>Note:</b>Please Select any one image to start a preivew and select single color block to view </p>
+                <span class="text-danger"><small><b>Disclaimer: </b>Actual colors may vary. This is due to computer monitors displaying colors differently and everyone can see these colors differently. We try extremely hard to ensure our photos are as life-like as possible, but please understand the actual color may vary slightly from your monitor.</small></span>
+           
+                <div class="col-md-4 col-sm-12">
+                    <div [ngClass]='colors.name' *ngFor="let colors of sampleColors;let i = index">
+                        <!-- <h2 class="">Sample {{i+1}}</h2> -->
+                        <h2 class="">Our Color Collection</h2>
+
+                       
+                        <div class="position-relative cursor-pointer" [ngStyle]="{'background-color':'#'+color.colorCode}"  [ngClass]="color.colorname" *ngFor="let color of colors.colorScheme" (click)="colorSelect(color.colorCode,colors.name)">
+                            <span class="icon-check-mark" *ngIf="((color.colorCode == selectedColor)&&(colors.name == templateScheme ))"><img src="../../../assets/icons/check.png" class="img-fluid"></span>
+                        </div>
+                        <!-- <div class='color1'></div> -->
+                    </div>
+                    <!-- <h2 class="">Sample 2</h2>
+                    <div class='subtle'>
+                        <div class='color1'></div>
+                        <div class='color2'></div>
+                        <div class='color3'></div>
+                        <div class='color4'></div>
+                        <div class='color5'></div>
+                    </div> -->
+                    
+                </div>
+                
+                <div class="col-md-8 col-sm-12">
+                    <div class="img-preview" [style.background-color]="getBackgroundColor(selectedColor)">
+                        <img [src]="backgroundImageUrl ? backgroundImageUrl : dummayImagePlaceholder" class="img-fluid">
+                    </div>
+                    <div class="play-image-placeholder my-5">
+                        <div class="d-flex">
+                            <div class="image-container position-relative cursor-pointer" [ngStyle]="{'background-image': 'url(' + url.url + ')'}" *ngFor="let url of templeteImage" (click)="changeImageUrl(url.url)">
+                                <span class="icon-check-mark" *ngIf="((url.url) == backgroundImageUrl)"><img src="../../../assets/icons/check.png" class="img-fluid"></span>
+                              <div class="negative-margin"> {{url.text}}</div> 
+                            </div>
+                        </div>
+                    </div>
+            
+                </div>
+            </div>
+        </div>
+    </section>
+</div>

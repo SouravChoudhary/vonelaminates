@@ -1,0 +1,99 @@
+.second-section-banner {
+    background-image: url('../../../assets/banner/ab2.jpg');
+    background-repeat: repeat;
+    background-size: contain;
+    background-position: center;
+    position: relative;
+    height: 100%;
+
+    &:after {
+        content: '';
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        background-color: rgba($color: #070400, $alpha: 0.8);
+    }
+}
+
+.card-layout {
+    margin: 28px auto;
+
+    .grid-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        -webkit-box-align: start;
+        -webkit-align-items: start;
+        -ms-flex-align: start;
+        align-items: start;
+        justify-items: center;
+        grid-gap: 4rem 3rem;
+    }
+
+    .grid-item {
+        display: block;
+        width: 100%;
+        position: relative;
+        cursor: pointer;
+    }
+
+    .grid-item:after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: -2rem;
+        left: 0;
+        margin: -1rem;
+        border-radius: 10px;
+        overflow: hidden;
+        z-index: -1;
+        background:rgba(251,194,24,0.8);
+        -webkit-clip-path: inset(2rem 0 4rem 2rem round 10px);
+        clip-path: inset(2rem 0 4rem 2rem round 10px);
+        contain: strict;
+        -webkit-transition: -webkit-clip-path 0.3s ease 0.1s;
+        transition: -webkit-clip-path 0.3s ease 0.1s;
+        transition: clip-path 0.3s ease 0.1s;
+        transition: clip-path 0.3s ease 0.1s, -webkit-clip-path 0.3s ease 0.1s;
+    }
+
+
+    .grid-item:hover::after {
+        -webkit-clip-path: inset(0 0 0 0 round 10px);
+        clip-path: inset(0 0 0 0 round 10px);
+        -webkit-transition-delay: 0s;
+        transition-delay: 0s;
+        bottom: 0;
+    }
+
+    img {
+        width: 100%;
+        max-width: 100%;
+        height: 420px;
+    }
+
+    .grid-header {
+        margin-bottom: 12px;
+    }
+
+    .content-wrap {
+        display: grid;
+        grid-template-columns: 13% 85%;
+        column-gap: 2%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .title {
+        padding-left: 5px;
+    }
+
+    .title>h2 {
+        font-size: 28px;
+        color: #fff;
+        font-weight: 500;
+
+    }
+}

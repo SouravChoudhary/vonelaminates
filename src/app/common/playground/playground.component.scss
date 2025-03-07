@@ -1,0 +1,86 @@
+.complement,
+.subtle {
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.complement > div,
+.subtle > div {
+  height: 120px;
+  width: 60px;
+  display: block;
+  float: left;
+}
+.complement {
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.complement .color1 {
+  background-color: #663333;
+}
+.complement .color2 {
+  background-color: #336666;
+}
+.complement .color3 {
+  background-color: #2b5555;
+}
+.complement .color4 {
+  background-color: #994d4d;
+}
+.complement .color5 {
+  background-color: #bb7777;
+}
+.complement > div {
+  height: 120px;
+  width: 60px;
+  display: block;
+  float: left;
+}
+.subtle {
+  overflow: hidden;
+  margin-bottom: 20px;
+} 
+.subtle .color2 {
+  background-color: #884a44;
+}
+.subtle .color3 {
+  background-color: #aa6355;
+}
+.subtle .color4 {
+  background-color: #442225;
+}
+.subtle .color5 {
+  background-color: #221114;
+}
+.subtle > div {
+  height: 120px;
+  width: 60px;
+  display: block;
+  float: left;
+}
+
+
+.icon-check-mark {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.image-container {
+  width: 164px;
+  height: 164px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin-right: 12px;
+  border-radius: 16px;
+  border: 2px solid #fbc218;
+  // border: 1px solid red;
+}
+.negative-margin {
+  margin-top: -30px;
+}

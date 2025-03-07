@@ -1,0 +1,23 @@
+.navbar-brand {
+    .main-logo {
+        height: 56px;
+    }
+}
+.bg-white {
+    background-color: #fff;
+    box-shadow: 0px 0px 6px 0px rgba(0,0,0,0.15);
+}
+.menu-navbar {
+    .navbar-nav {
+        .nav-item {
+            padding: 0px 28px;
+            a {
+                text-transform: uppercase;
+                &.active {
+                    color: rgba(251,194,24,1);
+                    font-weight: 700;
+                }
+            }
+        }
+    }
+}

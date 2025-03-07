@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "dist/vOnePlusLaminates",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

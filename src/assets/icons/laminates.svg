@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="68px" height="69.18921px" viewBox="0 0 68 69.18921" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <image width="50" height="50" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADIElEQVR4nO2ZP24TQRTGvxSEMhaFyyjiBEGKuAMUhgukToUp3FH6BlQRCpwBUkCdJgjbwsoFwKZwiUCigRRZNNKsNHr63uyb3WcpUvaTRkrs8cz89v2bmQV69ep1p1XFtgTwQHx3AuAm6XMN4Lnosw/gW9IntE8A7ot+E9HnN4DHZD17AGZJv2KQbcJICA1GQhSBzMUPFwAGos9YwPwDMBJ9DgCsxFjnAF4pEFVsvwAcxTkX4ruwNrMGBGbuCCNbGOOCwFwZ1tCoYNIvW3SzFCI8kB0ArzOwX8nc7paR/q5ZZqNA1NoBcEogWlmi1DL3ALwnk0vLPAXwNwNRzzXztMTYaJkhgA8Zd6gt8yz+nYMoiUuzrBP9Ef+HoJ6SBOAJcVMCUk/40uBmdfsB4KGSADzc6SQZswik5OmFfocNqTm0M6OVhw1jmdXGFUqLJhujii3E3W5mDLNGW4Y5VqxaCZiJoeA26okxXbYpmhX5TXBNrWjWELLQ3iqYtO++AtMJAtFPL4kLvBD9jsnkMn0OyJ6LpdipUos6QZwrZk5hZDyxhXpvQjtBbEgCeEs+W5MFe++kzZIQ6zhI7unX8ZNLqx4QlR1Dr9gsAbAkoO0Amip2pQS2TALFIBKiyy6WZTOWya4FSID4LvoUgaxIYLUtlMy12BamEq51QGIuFEqzPCFYsK+JO70jn20yWxeTPCG09JsuOJxXgnJWKoaQYplqaoBYkYLIYEIxTTUmMJddIWRgsySgBbZ2npk5XWh0hkhhHikQtwZmRGJiQs7n0gXm0VUs8bRwKpRZaQvZzVw2pAsZbRnGrNwChuTSgS3gjFhPjnWoWHXgddT1vCjQYiZ3+7j0unzwuLJJXUG62ZScTaSVc8dmszwhRg275rrYBZe13gG0Ult3krtYtmsO7WPyzmTPeGwullaNT+OFc64abwxbnSqm9aY5F10usbWKXbc3ESZ3Q8KOAexCw3KjuWxjGfZUruLLl/SzC+JOn0Uf7530oAREM+0RgZGBzc773jBm5QI77K9+Eog0sNk7E083MyuXnSSMdnm2TZhevXrdVf0HP6618k8XsMwAAAAASUVORK5CYII=" id="img_1" />
+  </defs>
+  <g id="Group">
+    <path d="M2.00012 0L66.0001 0L66.0001 69.1892L2.00012 69.1892L2.00012 0Z" id="Rectangle" fill="#FFFFFF" fill-rule="evenodd" stroke="none" />
+    <use xlink:href="#img_1" fill="#FFFFFF" stroke="none" transform="scale(1.36 1.36)" />
+  </g>
+</svg>
